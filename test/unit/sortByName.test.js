@@ -28,4 +28,22 @@ describe("Books names test suite", () => {
       "24 закона обольщения"
     ]);
   });
+
+
+  test("Books names with same values should stay unchanged", () => {
+    const input = [
+      "Властелин Колец",
+      "Гарри Поттер",
+      "Гарри Поттер"
+    ];
+    const expected = [
+      "Властелин Колец", 
+      "Гарри Поттер", 
+      "Гарри Поттер",
+    ];
+
+    const output = sorting.sortByName(input);
+
+    expect(output).toEqual(expected);
+  });
 });
